@@ -1,0 +1,406 @@
+/* =================================
+   VALENTINA CLOSET - ESTILO LUXO
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, sans-serif;
+    color: #392b3d;
+    background: #fcf7fa;
+}
+
+.topo {
+    padding: 38px 15px;
+    text-align: center;
+    background: linear-gradient(135deg, #e9d5f2, #f8e9ee, #eadcf5);
+    border-bottom: 2px solid #d5b477;
+}
+
+.topo h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5.5vw, 70px);
+    font-weight: bold;
+    letter-spacing: 4px;
+    line-height: 1.2;
+    color: #43234f;
+    text-shadow: 1px 2px 3px rgba(0,0,0,.08);
+}
+
+.topo p {
+    margin-top: 12px;
+    font-size: 17px;
+    letter-spacing: 2px;
+    color: #765b7c;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 17px 12px;
+    background: #fffdfb;
+    box-shadow: 0 3px 12px rgba(65,35,75,.08);
+    position: relative;
+    z-index: 2;
+}
+
+.menu a {
+    color: #51345c;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    transition: .3s;
+}
+
+.menu a:hover, .menu a:focus-visible {
+    color: #fff;
+    background: #80558d;
+    transform: translateY(-2px);
+}
+
+.banner {
+    min-height: 430px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    background-image:
+        linear-gradient(rgba(45,25,50,.35), rgba(45,25,50,.48)),
+        url("./banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    text-align: center;
+}
+
+.banner h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.15;
+    max-width: 700px;
+}
+
+.banner p {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 24px;
+    color: #fff;
+    background: linear-gradient(135deg, #80558d, #54345f);
+    border: 1px solid #d5b477;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.botao:hover, .botao:focus-visible {
+    background: #a477ad;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(70,40,80,.2);
+}
+
+.banner .botao {
+    background: #fffdfb;
+    color: #54345f;
+    padding: 15px 32px;
+}
+
+.banner .botao:hover { background: #eadcf5; }
+
+.conteudo {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    background: #fcf7fa;
+}
+
+.conteudo section {
+    margin-bottom: 55px;
+    scroll-margin-top: 20px;
+}
+
+.conteudo h2, .informacoes h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #54345f;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #dfc48f;
+}
+
+/* PESQUISA - VALENTINA CLOSET */
+.ferramentas-catalogo {
+    max-width: 1050px;
+    margin: 30px auto 25px;
+    padding: 32px;
+    background: linear-gradient(
+        135deg,
+        #f3dce9,
+        #ead8f0,
+        #f8e9ee
+    );
+    border: 1px solid #d6b875;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(67, 35, 79, 0.12);
+}
+
+.ferramentas-catalogo label {
+    display: block;
+    margin-bottom: 18px;
+    color: #43234f;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#busca-produtos {
+    width: 100%;
+    padding: 17px 20px;
+    background: #fffafd;
+    border: 2px solid #c9a7ce;
+    border-radius: 12px;
+    color: #43234f;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#busca-produtos:focus {
+    border-color: #a879ae;
+    box-shadow: 0 0 0 4px rgba(168, 121, 174, 0.18);
+}
+
+#busca-produtos::placeholder {
+    color: #9b819f;
+}
+
+.aviso-catalogo,
+.resultado-busca {
+    margin-top: 13px;
+    color: #684c70;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .ferramentas-catalogo {
+        margin: 25px 15px;
+        padding: 23px 18px;
+    }
+
+    .ferramentas-catalogo label {
+        font-size: 23px;
+    }
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.produto {
+    min-width: 0;
+    padding: 16px;
+    background: #fffdfb;
+    border: 1px solid #eadce9;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(70,40,80,.07);
+    transition: .3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(70,40,80,.14);
+    border-color: #d5b477;
+}
+
+/* Imagem inteira, sem cortar a peça */
+.produto img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    background: #f8f3f7;
+    border-radius: 10px;
+}
+
+.produto h3 {
+    margin: 16px 0 9px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.4;
+    color: #49304f;
+}
+
+.produto p {
+    margin: 10px 0;
+    font-size: 19px;
+    font-weight: bold;
+    color: #80558d;
+}
+
+.opcoes-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    margin: 14px 0 5px;
+    text-align: left;
+}
+
+.opcoes-produto label {
+    display: block;
+    margin-bottom: 5px;
+    color: #654d6b;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.opcoes-produto select {
+    width: 100%;
+    min-width: 0;
+    padding: 9px 7px;
+    border: 1px solid #d8c4dc;
+    border-radius: 8px;
+    background: #fff;
+    color: #392b3d;
+    font-size: 13px;
+}
+
+.produto .botao {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.produto[hidden] { display: none !important; }
+
+.informacoes {
+    padding: 42px 20px;
+    text-align: center;
+    background: #fffdfb;
+    border-top: 1px solid #eadce9;
+}
+
+.informacoes h2 {
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.informacoes-grade {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.informacoes-grade article {
+    padding: 22px;
+    background: #fcf7fa;
+    border: 1px solid #eadce9;
+    border-radius: 12px;
+}
+
+.informacoes-grade h3 {
+    margin-bottom: 10px;
+    color: #54345f;
+    font-family: Georgia, serif;
+}
+
+.informacoes-grade p, .troca p {
+    color: #654d6b;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.troca p {
+    max-width: 760px;
+    margin: 0 auto 15px;
+}
+
+.contato {
+    padding: 45px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #eadcf5, #f8e9ee);
+    border-top: 2px solid #d5b477;
+}
+
+.contato h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #54345f;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    font-size: 16px;
+    color: #654d6b;
+    margin-bottom: 15px;
+}
+
+footer {
+    padding: 22px;
+    text-align: center;
+    font-size: 14px;
+    color: #fff;
+    background: #49304f;
+}
+
+@media (max-width: 900px) {
+    .produtos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .produto img { height: 260px; }
+    .conteudo { padding: 30px 18px; }
+    .informacoes-grade { grid-template-columns: 1fr; max-width: 600px; }
+}
+
+@media (max-width: 480px) {
+    .topo { padding: 25px 10px; }
+    .topo h1 { font-size: 29px; letter-spacing: 2px; }
+    .topo p { font-size: 14px; }
+    .menu { gap: 5px; padding: 12px 5px; }
+    .menu a { font-size: 13px; padding: 10px 11px; }
+    .banner { min-height: 340px; padding: 35px 15px; }
+    .banner h2 { font-size: 32px; }
+    .banner p { font-size: 16px; }
+    .conteudo { padding: 25px 10px; }
+    .conteudo h2, .informacoes h2 { font-size: 23px; }
+    .produtos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .produto { padding: 8px; border-radius: 10px; }
+    .produto img { height: 190px; }
+    .produto h3 { font-size: 14px; }
+    .produto p { font-size: 16px; }
+    .opcoes-produto { grid-template-columns: 1fr; }
+    .opcoes-produto select { font-size: 12px; }
+    .botao { padding: 10px 12px; font-size: 13px; }
+    .contato h2 { font-size: 24px; }
+}
+
+@media (max-width: 350px) {
+    .produtos { grid-template-columns: 1fr; }
+    .produto img { height: 260px; }
+    .topo h1 { font-size: 25px; }
+}
